@@ -30,7 +30,7 @@ Raw sales data from Excel, turned into a full data warehouse, from the database 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
 ## AI: Long Narde with three AI players
-**`long-narde-ai`**
+**[long-narde-ai](https://github.com/MilenaMkrtumyan/long-narde-ai)**
 
 The board game Long Narde, played by three AI agents: Expectiminimax, Expectiminimax with pruning, and Monte Carlo Tree Search. It comes with a very cool web app where you can play against them and watch how each one makes its moves.
 
@@ -40,7 +40,7 @@ The board game Long Narde, played by three AI agents: Expectiminimax, Expectimin
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 ## Databases: Smart City Infrastructure
-**`YSCIM-project`**
+**[YSCIM-project](https://github.com/haakoobyaan/YSCIM-project)**
 
 A database for running a city's infrastructure: sensors and their readings, incidents, outages, maintenance and utility bills. It goes from the ER diagram and table design to generated test data and more advanced queries and functions.
 
