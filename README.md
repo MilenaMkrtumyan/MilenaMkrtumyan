@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=44&duration=2200&pause=100000&color=E6EDF3&center=true&vCenter=true&repeat=false&width=600&height=70&lines=Milena+Mkrtumyan" alt="Milena Mkrtumyan" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=44&duration=2200&pause=100000&color=E6EDF3&center=true&vCenter=true&repeat=false&width=600&height=70&lines=Milena+Mkrtumyan" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=44&duration=2200&pause=100000&color=1F2328&center=true&vCenter=true&repeat=false&width=600&height=70&lines=Milena+Mkrtumyan" alt="Milena Mkrtumyan" />
+  </picture>
 </p>
 
 <p align="center">
